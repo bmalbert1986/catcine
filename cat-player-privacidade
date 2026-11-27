@@ -1,45 +1,11 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="utf-8" />
-  <title>Política de Privacidade - Cat Player</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <style>
-    body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 24px 16px 40px;
-      line-height: 1.6;
-      color: #222;
-      background: #fafafa;
-    }
-    h1, h2, h3 {
-      color: #111;
-    }
-    h1 {
-      margin-bottom: 0.2em;
-    }
-    h2 {
-      margin-top: 1.4em;
-    }
-    p {
-      margin: 0.5em 0 0.9em;
-    }
-    ul {
-      margin: 0.4em 0 0.9em 1.2em;
-    }
-    small {
       color: #666;
     }
   </style>
 </head>
 <body>
-
   <h1>Política de Privacidade</h1>
   <p><strong>Cat Player</strong></p>
-  <p><small>Última atualização: 11 de março de 2026</small></p>
-
+  <p><small>Última atualização: 27 de novembro de 2026</small></p>
   <h2>1. Visão geral</h2>
   <p>
     O aplicativo <strong>Cat Player</strong> funciona exclusivamente como um
@@ -51,10 +17,9 @@
     de terceiros configurados pelo próprio usuário. O usuário é o único
     responsável por possuir direitos de acesso a esse conteúdo.
   </p>
-
   <h2>2. Dados que coletamos</h2>
-  <h3>2.1. Dados armazenados localmente no dispositivo</h3>
-  <p>O Cat Player armazena apenas algumas informações no próprio dispositivo do usuário, como:</p>
+  <h3>2.1. Dados armazenados localmente no aparelho</h3>
+  <p>O Cat Player armazena apenas algumas informações no próprio aparelho do usuário, como:</p>
   <ul>
     <li>URL do servidor configurado pelo usuário;</li>
     <li>Nome de usuário e senha utilizados para login no servidor;</li>
@@ -63,12 +28,11 @@
     <li>Configurações de controle parental (PIN).</li>
   </ul>
   <p>
-    Esses dados são gravados localmente (por exemplo, em
-    <em>SharedPreferences</em> / armazenamento interno) apenas para facilitar o
-    uso do aplicativo. O desenvolvedor do Cat Player <strong>não</strong> tem
-    acesso direto a essas informações.
+    Esses dados são gravados no armazenamento local do aparelho (localStorage),
+    apenas para facilitar o uso do aplicativo. Esses dados ficam somente no
+    aparelho; o desenvolvedor do Cat Player não tem acesso a eles por esse
+    caminho.
   </p>
-
   <h3>2.2. Dados enviados a servidores de terceiros</h3>
   <p>
     Ao configurar um servidor no aplicativo, as credenciais (URL, usuário,
@@ -77,11 +41,24 @@
   </p>
   <p>
     Todas as requisições de login, listas de canais, EPG, filmes e séries são
-    feitas diretamente entre o seu dispositivo e o servidor que você informou.
+    feitas diretamente entre o seu aparelho e o servidor que você informou.
     O desenvolvedor do Cat Player não controla, nem é responsável, pelos dados
     tratados por esses servidores de terceiros.
   </p>
-
+  <h3>2.3. Ativação por MAC</h3>
+  <p>
+    Se o usuário optar por ativar o aplicativo pelo endereço MAC do aparelho,
+    esse endereço é enviado a um serviço de ativação operado pelo
+    desenvolvedor (<em>cat-player-mac-api.onrender.com</em>). Esse serviço
+    devolve ao aparelho as credenciais de acesso ao servidor do provedor.
+  </p>
+  <p>
+    Nessa consulta, são enviados apenas o endereço MAC do aparelho e, quando
+    informado pelo usuário, o código do revendedor. Não são enviados nome,
+    e-mail ou outros dados pessoais. Os cadastros de MAC e de credenciais de
+    ativação ficam em uma planilha mantida pelo desenvolvedor, usada somente
+    para essa finalidade.
+  </p>
   <h2>3. Como usamos as informações</h2>
   <p>
     As informações armazenadas localmente são usadas apenas para:
@@ -94,9 +71,12 @@
     <li>Aplicar o controle parental configurado (bloqueio de conteúdo adulto).</li>
   </ul>
   <p>
+    O endereço MAC e o código do revendedor enviados na ativação são usados
+    somente para liberar as credenciais de acesso do aparelho.
+  </p>
+  <p>
     O Cat Player não vende, aluga ou compartilha essas informações com terceiros.
   </p>
-
   <h2>4. Conteúdo de terceiros</h2>
   <p>
     O Cat Player não fornece nenhuma lista de canais, filmes ou séries. Todo o
@@ -110,7 +90,6 @@
     <li>Garantir que não esteja violando direitos autorais ou leis locais;</li>
     <li>Respeitar os termos de uso do provedor do servidor utilizado.</li>
   </ul>
-
   <h2>5. Conteúdo adulto e controle parental</h2>
   <p>
     Alguns servidores configurados pelo usuário podem fornecer conteúdo adulto.
@@ -121,11 +100,10 @@
   <p>
     Ainda assim, a exibição de conteúdo adulto depende exclusivamente das listas
     e servidores utilizados. Pais ou responsáveis devem configurar o controle
-    parental no aplicativo e supervisionar o uso, especialmente em dispositivos
+    parental no aplicativo e supervisionar o uso, especialmente em aparelhos
     acessíveis a menores de idade.
   </p>
-
-  <h2>6. Permissões do dispositivo</h2>
+  <h2>6. Permissões do aparelho</h2>
   <p>
     O Cat Player solicita apenas as permissões estritamente necessárias para
     seu funcionamento (por exemplo, acesso à internet para se conectar ao
@@ -135,20 +113,25 @@
     O aplicativo não solicita acesso a contatos, SMS, fotos, microfone ou outras
     informações sensíveis que não sejam necessárias à reprodução de mídia.
   </p>
-
   <h2>7. Serviços de terceiros e anúncios</h2>
   <p>
-    No momento, o Cat Player não integra SDKs de anúncios ou serviços de
-    análise que coletem dados de uso para terceiros. Se isso mudar no futuro,
-    esta política será atualizada descrevendo claramente quais dados são
-    coletados e com qual finalidade.
+    No momento, o Cat Player não integra SDKs de anúncios nem serviços de
+    análise que coletem dados de uso para terceiros.
   </p>
-
+  <p>
+    O teste de velocidade, disponível em Configurações, faz requisições a
+    serviços públicos de medição (Google e Cloudflare) apenas para medir a
+    velocidade da conexão, sem enviar dados pessoais.
+  </p>
+  <p>
+    Se isso mudar no futuro, esta política será atualizada descrevendo
+    claramente quais dados são coletados e com qual finalidade.
+  </p>
   <h2>8. Segurança</h2>
   <p>
     O Cat Player procura utilizar práticas razoáveis para proteger as
-    informações armazenadas localmente no dispositivo. No entanto, nenhum
-    método de armazenamento ou transmissão é 100% seguro.
+    informações armazenadas no aparelho. No entanto, nenhum método de
+    armazenamento ou transmissão é 100% seguro.
   </p>
   <p>
     Recomenda-se que o usuário:
@@ -156,26 +139,28 @@
   <ul>
     <li>Utilize senhas fortes para suas contas de servidor;</li>
     <li>Não compartilhe suas credenciais com terceiros;</li>
-    <li>Proteja o dispositivo com senha, PIN ou biometria.</li>
+    <li>Proteja o aparelho com senha, PIN ou biometria.</li>
   </ul>
-
   <h2>9. Seus direitos</h2>
   <p>
-    Como os dados de login, favoritos e progresso são armazenados localmente no
-    dispositivo, você pode apagá-los a qualquer momento, por exemplo:
+    Como os dados de login, favoritos e progresso são armazenados no aparelho,
+    você pode apagá-los a qualquer momento, por exemplo:
   </p>
   <ul>
-    <li>Usando a opção de “Sair / Trocar conta” dentro do aplicativo;</li>
-    <li>Desinstalando o aplicativo do dispositivo.</li>
+    <li>Usando a opção de "Sair / Trocar conta" dentro do aplicativo;</li>
+    <li>Removendo a conta em Configurações, na seção de contas;</li>
+    <li>Desinstalando o aplicativo do aparelho.</li>
   </ul>
-
+  <p>
+    Para solicitar a remoção do MAC e das credenciais cadastradas na ativação
+    por MAC, entre em contato pelo e-mail abaixo.
+  </p>
   <h2>10. Alterações nesta política</h2>
   <p>
     Esta Política de Privacidade pode ser atualizada periodicamente. Sempre que
     houver uma mudança relevante, a nova versão será publicada nesta mesma
     página com a data de atualização revisada.
   </p>
-
   <h2>11. Contato</h2>
   <p>
     Se você tiver dúvidas sobre esta Política de Privacidade ou sobre o
@@ -184,6 +169,5 @@
   <p>
     <strong>bmalbert2011@gmail.com</strong>
   </p>
-
 </body>
 </html>
